@@ -36,10 +36,11 @@ switches on reachability. Every rule named below is a built-in one.
 
 ## GitLab
 
-This project is the GitLab.com copy of
-[supply-chain-audit-demo-python](https://github.com/Vlad-Mirzoian/supply-chain-audit-demo-python)
-with the same branches. [`.gitlab-ci.yml`](.gitlab-ci.yml) runs the three jobs of
-the GitHub workflow on GitLab.com runners, every image pinned to a digest:
+The same repository, with the same branches and commits, is published on
+GitLab.com as
+[supply-chain-audit-demo-python](https://gitlab.com/Vlad-Mirzoian/supply-chain-audit-demo-python).
+[`.gitlab-ci.yml`](.gitlab-ci.yml) runs the three jobs of the GitHub workflow on
+GitLab.com runners, every image pinned to a digest:
 
 1. **audit** — the same `ssca ci-audit` and `ssca scan` with the project policy;
    the reports, SBOMs and the evidence bundle are kept as job artifacts, the data
@@ -50,14 +51,15 @@ the GitHub workflow on GitLab.com runners, every image pinned to a digest:
 3. **release-gate** — `ssca verify-artifact --repo` with the path of this project
    accepts the wheel only when it was signed by a pipeline of this project.
 
-The scenario branches are opened as merge requests. CI/CD variables (not
+There the scenario branches are opened as merge requests. CI/CD variables (not
 protected, so that merge request pipelines read them): `SSCA_URL`, a release
 of ssca, and `SSCA_SHA256`, its checksum.
 
 ## Scenarios
 
 `main` is the clean service and passes. Each scenario branch adds one realistic
-supply-chain attack or mistake and is opened as a pull request against `main`:
+supply-chain attack or mistake and is opened as a pull request (on GitLab a
+merge request) against `main`:
 
 | Branch | Change in the pull request | Expected decision |
 |---|---|---|
