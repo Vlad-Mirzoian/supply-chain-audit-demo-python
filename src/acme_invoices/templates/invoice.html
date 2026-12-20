@@ -1,0 +1,5 @@
+<h1>Invoice</h1>
+<ul>
+{% for name, count, price in lines %}  <li>{{ name }}: {{ count }} × {{ "%.2f"|format(price) }} €</li>
+{% endfor %}</ul>
+<p>Total: {{ "%.2f"|format(total) }} €</p>

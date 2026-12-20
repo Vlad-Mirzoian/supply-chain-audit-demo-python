@@ -1,0 +1,17 @@
+[project]
+name = "acme-invoices-api"
+version = "1.0.0"
+description = "Invoice service of the ACME web shop (demo application)"
+requires-python = ">=3.12"
+dependencies = [
+    "flask==3.1.3",
+    "gunicorn==27.0.1",
+    "pyyaml==6.0.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "acme_invoices"

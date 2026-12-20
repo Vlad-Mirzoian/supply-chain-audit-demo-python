@@ -1,0 +1,2 @@
+# the build tool of the pipeline, wheel for Linux x86-64
+uv==0.13.14 --hash=sha256:85c4e2d5f0523ada5960ac12795462083e0b5a28a32498637563704d7bff4632
