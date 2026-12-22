@@ -2,7 +2,7 @@
 
 Demo repository for [ssca](https://github.com/Vlad-Mirzoian/supply-chain-audit),
 the software supply-chain auditing suite. It is the Python counterpart of
-[supply-chain-audit-demo](https://github.com/Vlad-Mirzoian/supply-chain-audit-demo),
+[supply-chain-audit-demo-npm](https://github.com/Vlad-Mirzoian/supply-chain-audit-demo-npm),
 which shows npm. **ACME and its invoice service are fictional.** The application
 is a small Flask service with a lockfile of uv; what matters is its CI pipeline,
 which runs ssca as a supply-chain gate on every push and pull request.
