@@ -75,7 +75,8 @@ importing it started an infostealer. It was removed from PyPI and is listed in
 OSV as MAL-2024-12338. The release of `itsdangerous` named in p3 is not affected:
 only the lockfile entry of the branch is changed.
 
-The decisions above were obtained with ssca 1.2.2 on 20 December 2026. The scores
+The decisions above were obtained with ssca 1.3.0 on the data of 20
+December 2026. The scores
 of individual components can change over time as advisories and registry data
 change.
 
